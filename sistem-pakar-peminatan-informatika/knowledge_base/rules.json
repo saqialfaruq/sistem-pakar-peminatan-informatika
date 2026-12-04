@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "domain": "Rekomendasi Jalur Belajar dan Peminatan Mahasiswa Informatika",
+    "method": "Forward Chaining + Certainty Factor (CF)",
+    "sources": [
+      "ACM/IEEE-CS/AAAI Computing Curricula 2023 (CS2023)",
+      "Panduan Kurikulum Program Studi Informatika Berbasis KKNI & OBE"
+    ]
+  },
+  "facts": {
+    "F01": "Memiliki minat tinggi pada matematika, statistika, dan aljabar linear",
+    "F02": "Tertarik membangun model cerdas, prediksi data, atau otomasi berbasis pembelajaran mesin",
+    "F03": "Mahir atau suka menulis kode Python untuk pemrosesan data dan algoritma",
+    "F04": "Tertarik menganalisis dataset besar dan membuat visualisasi insight bisnis",
+    "F05": "Memiliki ketelitian tinggi dalam membersihkan data dan melakukan uji hipotesis statistik",
+    "F06": "Suka membangun tampilan antarmuka web/mobile yang interaktif dan responsif",
+    "F07": "Tertarik merancang arsitektur backend, REST API, dan manajemen basis data",
+    "F08": "Senang melihat hasil pengembangan produk digital yang langsung digunakan pengguna",
+    "F09": "Tertarik pada keamanan jaringan, kriptografi, dan perlindungan sistem dari serangan",
+    "F10": "Suka menganalisis celah keamanan (penetration testing) dan forensik digital",
+    "F11": "Memahami sistem operasi Linux, protokol jaringan (TCP/IP), dan administrasi server",
+    "F12": "Memiliki kepekaan visual, empati pengguna, dan minat pada riset pengalaman pengguna (UX)",
+    "F13": "Suka membuat wireframe, prototipe aplikasi, dan menguji alur interaksi produk",
+    "F14": "Tertarik pada arsitektur cloud, otomatisasi deployment (CI/CD), dan orkestrasi kontainer",
+    "F15": "Suka mengelola infrastruktur server skala besar agar reliabel dan terukur"
+  },
+  "specializations": {
+    "P01": {
+      "name": "Artificial Intelligence & Machine Learning (AI/ML)",
+      "description": "Fokus pada pengembangan sistem cerdas, deep learning, natural language processing, dan computer vision.",
+      "recommended_courses": [
+        "Kecerdasan Buatan",
+        "Machine Learning",
+        "Deep Learning",
+        "Pengolahan Citra Digital",
+        "Natural Language Processing"
+      ],
+      "career_paths": [
+        "Machine Learning Engineer",
+        "AI Research Engineer",
+        "Computer Vision Engineer"
+      ]
+    },
+    "P02": {
+      "name": "Data Science & Analytics",
+      "description": "Fokus pada ekstraksi wawasan bisnis dari data skala besar melalui statistika, data mining, dan visualisasi.",
+      "recommended_courses": [
+        "Data Mining",
+        "Statistika Probabilitas",
+        "Big Data Analytics",
+        "Visualisasi Data",
+        "Sistem Pendukung Keputusan"
+      ],
+      "career_paths": [
+        "Data Scientist",
+        "Data Analyst",
+        "Business Intelligence Analyst"
+      ]
+    },
+    "P03": {
+      "name": "Full-Stack Web & Mobile Development",
+      "description": "Fokus pada rekayasa perangkat lunak end-to-end mulai dari frontend interaktif hingga backend dan basis data.",
+      "recommended_courses": [
+        "Pemrograman Web",
+        "Pemrograman Mobile",
+        "Rekayasa Perangkat Lunak",
+        "Basis Data Lanjut",
+        "Arsitektur Perangkat Lunak"
+      ],
+      "career_paths": [
+        "Full-Stack Developer",
+        "Backend Engineer",
+        "Frontend / Mobile Developer"
+      ]
+    },
+    "P04": {
+      "name": "Cyber Security & Digital Forensics",
+      "description": "Fokus pada pengamanan infrastruktur jaringan, aplikasi, analisis kerentanan, serta investigasi insiden siber.",
+      "recommended_courses": [
+        "Keamanan Jaringan",
+        "Kriptografi",
+        "Ethical Hacking & Pentesting",
+        "Forensik Digital",
+        "Sistem Operasi Lanjut"
+      ],
+      "career_paths": [
+        "Security Analyst (SOC)",
+        "Penetration Tester",
+        "Digital Forensics Investigator"
+      ]
+    },
+    "P05": {
+      "name": "UI/UX & Product Design",
+      "description": "Fokus pada perancangan pengalaman pengguna yang intuitif, riset kebutuhan pengguna, dan desain antarmuka.",
+      "recommended_courses": [
+        "Interaksi Manusia dan Komputer (IMK)",
+        "Desain Antarmuka Pengguna",
+        "Riset Pengalaman Pengguna",
+        "Digital Entrepreneurship"
+      ],
+      "career_paths": [
+        "UI/UX Designer",
+        "Product Designer",
+        "UX Researcher"
+      ]
+    },
+    "P06": {
+      "name": "Cloud Computing & DevOps Engineering",
+      "description": "Fokus pada otomatisasi siklus pengembangan perangkat lunak, manajemen infrastruktur cloud, dan keandalan sistem.",
+      "recommended_courses": [
+        "Komputasi Awan (Cloud Computing)",
+        "Administrasi Sistem & Jaringan",
+        "DevOps & CI/CD",
+        "Sistem Terdistribusi"
+      ],
+      "career_paths": [
+        "DevOps Engineer",
+        "Cloud Solutions Architect",
+        "Site Reliability Engineer (SRE)"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "conditions": [
+        "F01",
+        "F02"
+      ],
+      "conclusion": "P01",
+      "cf_expert": 0.85,
+      "description": "Minat matematika kuat + ketertarikan membangun model cerdas mengarah kuat ke AI/ML."
+    },
+    {
+      "id": "R02",
+      "conditions": [
+        "F02",
+        "F03"
+      ],
+      "conclusion": "P01",
+      "cf_expert": 0.8,
+      "description": "Ketertarikan model prediksi + kemampuan pemrograman Python mendukung spesialisasi AI/ML."
+    },
+    {
+      "id": "R03",
+      "conditions": [
+        "F01",
+        "F04",
+        "F05"
+      ],
+      "conclusion": "P02",
+      "cf_expert": 0.9,
+      "description": "Statistika + analisis dataset besar + ketelitian uji hipotesis adalah inti Data Science."
+    },
+    {
+      "id": "R04",
+      "conditions": [
+        "F03",
+        "F04"
+      ],
+      "conclusion": "P02",
+      "cf_expert": 0.75,
+      "description": "Pemrograman Python untuk pengolahan data + minat visualisasi insight mendukung Data Science."
+    },
+    {
+      "id": "R05",
+      "conditions": [
+        "F06",
+        "F08"
+      ],
+      "conclusion": "P03",
+      "cf_expert": 0.8,
+      "description": "Minat antarmuka interaktif + orientasi produk yang langsung dipakai pengguna mengarah ke Web/Mobile Dev."
+    },
+    {
+      "id": "R06",
+      "conditions": [
+        "F07",
+        "F08"
+      ],
+      "conclusion": "P03",
+      "cf_expert": 0.85,
+      "description": "Minat arsitektur backend/API + pengembangan aplikasi siap pakai sangat sesuai untuk Full-Stack Dev."
+    },
+    {
+      "id": "R07",
+      "conditions": [
+        "F06",
+        "F07"
+      ],
+      "conclusion": "P03",
+      "cf_expert": 0.9,
+      "description": "Kombinasi minat frontend dan backend adalah fondasi utama Full-Stack Development."
+    },
+    {
+      "id": "R08",
+      "conditions": [
+        "F09",
+        "F11"
+      ],
+      "conclusion": "P04",
+      "cf_expert": 0.85,
+      "description": "Minat keamanan jaringan + penguasaan Linux dan TCP/IP mengarah ke Cyber Security."
+    },
+    {
+      "id": "R09",
+      "conditions": [
+        "F09",
+        "F10"
+      ],
+      "conclusion": "P04",
+      "cf_expert": 0.9,
+      "description": "Minat kriptografi/proteksi + analisis celah keamanan (pentesting) sangat kuat ke Cyber Security."
+    },
+    {
+      "id": "R10",
+      "conditions": [
+        "F12",
+        "F13"
+      ],
+      "conclusion": "P05",
+      "cf_expert": 0.9,
+      "description": "Empati pengguna + kemampuan prototyping wireframe adalah kompetensi inti UI/UX Design."
+    },
+    {
+      "id": "R11",
+      "conditions": [
+        "F06",
+        "F12"
+      ],
+      "conclusion": "P05",
+      "cf_expert": 0.7,
+      "description": "Minat tampilan antarmuka + kepekaan visual mendukung peminatan UI/UX Design."
+    },
+    {
+      "id": "R12",
+      "conditions": [
+        "F11",
+        "F14"
+      ],
+      "conclusion": "P06",
+      "cf_expert": 0.85,
+      "description": "Penguasaan Linux/server + minat arsitektur cloud dan CI/CD mengarah ke Cloud & DevOps."
+    },
+    {
+      "id": "R13",
+      "conditions": [
+        "F14",
+        "F15"
+      ],
+      "conclusion": "P06",
+      "cf_expert": 0.9,
+      "description": "Minat otomatisasi deployment + pengelolaan infrastruktur skala besar adalah inti Cloud & DevOps."
+    }
+  ]
+}

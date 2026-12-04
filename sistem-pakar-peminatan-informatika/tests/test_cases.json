@@ -1,0 +1,107 @@
+[
+  {
+    "id": "TC01",
+    "scenario_name": "Kandidat Kuat AI & Machine Learning (Multi-Rule Firing)",
+    "input_facts": {
+      "F01": 0.8,
+      "F02": 1.0,
+      "F03": 0.8
+    },
+    "expected_top_id": "P01",
+    "expected_label": "P01 - Artificial Intelligence & Machine Learning (CF = 0.8848)"
+  },
+  {
+    "id": "TC02",
+    "scenario_name": "Kandidat Spesialis Data Science & Analytics",
+    "input_facts": {
+      "F01": 0.8,
+      "F03": 0.6,
+      "F04": 1.0,
+      "F05": 0.8
+    },
+    "expected_top_id": "P02",
+    "expected_label": "P02 - Data Science & Analytics (CF = 0.8460)"
+  },
+  {
+    "id": "TC03",
+    "scenario_name": "Kandidat Full-Stack Web & Mobile Development",
+    "input_facts": {
+      "F06": 0.8,
+      "F07": 0.8,
+      "F08": 1.0
+    },
+    "expected_top_id": "P03",
+    "expected_label": "P03 - Full-Stack Web & Mobile Development (CF = 0.9677)"
+  },
+  {
+    "id": "TC04",
+    "scenario_name": "Kandidat Cyber Security & Digital Forensics",
+    "input_facts": {
+      "F09": 1.0,
+      "F10": 0.8,
+      "F11": 0.8
+    },
+    "expected_top_id": "P04",
+    "expected_label": "P04 - Cyber Security & Digital Forensics (CF = 0.9104)"
+  },
+  {
+    "id": "TC05",
+    "scenario_name": "Kandidat UI/UX & Product Design",
+    "input_facts": {
+      "F12": 1.0,
+      "F13": 0.8
+    },
+    "expected_top_id": "P05",
+    "expected_label": "P05 - UI/UX & Product Design (CF = 0.7200)"
+  },
+  {
+    "id": "TC06",
+    "scenario_name": "Kandidat Cloud Computing & DevOps Engineering",
+    "input_facts": {
+      "F11": 0.8,
+      "F14": 1.0,
+      "F15": 0.8
+    },
+    "expected_top_id": "P06",
+    "expected_label": "P06 - Cloud Computing & DevOps Engineering (CF = 0.9104)"
+  },
+  {
+    "id": "TC07",
+    "scenario_name": "Irisan Minat Frontend & UI/UX (Perbandingan P03 vs P05)",
+    "input_facts": {
+      "F06": 0.8,
+      "F08": 0.8,
+      "F12": 0.6
+    },
+    "expected_top_id": "P03",
+    "expected_label": "P03 unggul (CF = 0.6400) dibanding P05 (CF = 0.4200)"
+  },
+  {
+    "id": "TC08",
+    "scenario_name": "Irisan Minat AI/ML vs Data Science dengan CF Rendah",
+    "input_facts": {
+      "F01": 0.4,
+      "F02": 0.4,
+      "F04": 0.4,
+      "F05": 0.4
+    },
+    "expected_top_id": "P02",
+    "expected_label": "P02 unggul (CF = 0.3600) dibanding P01 (CF = 0.3400)"
+  },
+  {
+    "id": "TC09",
+    "scenario_name": "Edge Case: Input Fakta Tunggal Tidak Cukup Memicu Aturan",
+    "input_facts": {
+      "F01": 1.0
+    },
+    "expected_top_id": "no_match",
+    "expected_label": "Status no_match (Tidak ada aturan yang seluruh premisnya terpenuhi)"
+  },
+  {
+    "id": "TC10",
+    "scenario_name": "Edge Case: Input Kosong / Semua Jawaban 0 (Tidak Minat)",
+    "input_facts": {},
+    "expected_top_id": "no_facts",
+    "expected_label": "Status no_facts (Menangani input kosong tanpa crash)"
+  }
+]
